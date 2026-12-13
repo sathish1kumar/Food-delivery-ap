@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <radialGradient id="sbg" cx="50%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#2c241d"/>
+      <stop offset="100%" stop-color="#141210"/>
+    </radialGradient>
+    <linearGradient id="leafGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2e8b3c"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </linearGradient>
+    <linearGradient id="dosaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6c453"/>
+      <stop offset="55%" stop-color="#d98a26"/>
+      <stop offset="100%" stop-color="#9a5012"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#sbg)"/>
+  <!-- Banana Leaf Plate -->
+  <path d="M75 245 C90 120, 260 95, 515 140 C535 205, 510 345, 345 368 C175 385, 80 330, 75 245 Z" fill="url(#leafGrad)" stroke="#4ade80" stroke-width="2" stroke-opacity="0.35"/>
+  <path d="M85 242 Q300 225 510 218" fill="none" stroke="#86efac" stroke-width="3" stroke-opacity="0.35"/>
+  <!-- Crispy Golden Masala Dosa Roll -->
+  <path d="M125 280 L435 168 C458 188, 455 248, 425 275 L155 322 C125 322, 112 300, 125 280 Z" fill="url(#dosaGrad)" stroke="#7c2d12" stroke-width="2"/>
+  <ellipse cx="142" cy="300" rx="22" ry="20" fill="#eab308" stroke="#92400e" stroke-width="2"/>
+  <!-- Potato Masala Filling Peek -->
+  <circle cx="140" cy="300" r="13" fill="#facc15"/>
+  <circle cx="136" cy="296" r="2.5" fill="#15803d"/>
+  <circle cx="146" cy="304" r="2.5" fill="#78350f"/>
+  <!-- Crisp Roast Texture Lines -->
+  <g stroke="#92400e" stroke-width="2" opacity="0.4" fill="none">
+    <path d="M210 250 Q250 245 290 225"/>
+    <path d="M265 275 Q320 265 370 238"/>
+    <path d="M310 205 Q355 198 395 182"/>
+  </g>
+  <!-- Steel Katori Bowls (Sambar, Coconut Chutney, Tomato Chutney) -->
+  <!-- Sambar Bowl -->
+  <g transform="translate(260, 155)">
+    <circle cx="0" cy="0" r="40" fill="#d1d5db"/>
+    <circle cx="0" cy="0" r="34" fill="#d97706"/>
+    <circle cx="-10" cy="-6" r="5" fill="#ea580c"/>
+    <circle cx="12" cy="8" r="4" fill="#16a34a"/>
+    <circle cx="6" cy="-12" r="3" fill="#fef08a"/>
+  </g>
+  <!-- Coconut Chutney -->
+  <g transform="translate(360, 148)">
+    <circle cx="0" cy="0" r="34" fill="#d1d5db"/>
+    <circle cx="0" cy="0" r="28" fill="#f8fafc"/>
+    <circle cx="-4" cy="-2" r="3" fill="#16a34a"/>
+    <circle cx="6" cy="4" r="2" fill="#1f2937"/>
+    <circle cx="-8" cy="8" r="2" fill="#1f2937"/>
+  </g>
+  <!-- Tomato Chutney -->
+  <g transform="translate(445, 290)">
+    <circle cx="0" cy="0" r="34" fill="#d1d5db"/>
+    <circle cx="0" cy="0" r="28" fill="#dc2626"/>
+    <circle cx="-5" cy="-4" r="2.5" fill="#1f2937"/>
+    <circle cx="6" cy="5" r="3" fill="#fef08a"/>
+  </g>
+  <!-- Crispy Medu Vada -->
+  <g transform="translate(295, 308)">
+    <circle cx="0" cy="0" r="28" fill="#c26a1b" stroke="#7c2d12" stroke-width="2"/>
+    <circle cx="0" cy="0" r="9" fill="#166534"/>
+  </g>
+</svg>
